@@ -1,0 +1,7 @@
+Student_Management.studedata('Pruthviraj', 59, 'A');
+
+List<Student__c> students = Student_Management.printdata();
+
+for(Student__c s : students){
+    System.debug(s.Name + ' - ' + s.Age__c + ' - ' + s.Grade__c);
+}

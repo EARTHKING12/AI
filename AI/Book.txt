@@ -1,0 +1,7 @@
+book_Management.bookdata('Pune', 2003, 'Pruthvi');
+
+List<Book__c> students = book_Management.printdata();
+
+for(Book__c s : students){
+    System.debug(s.Name + ' - ' + s.Publication_year__c + ' - ' + s.auther__c);
+}

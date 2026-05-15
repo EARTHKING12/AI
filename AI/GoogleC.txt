@@ -1,0 +1,7 @@
+ls 
+git clone https://github.com/Asabeneh/30-Days-Of-Python.git
+ls
+cd 30-Days-Of-Python
+cd 01_Day_Introduction
+ls
+python helloworld.py
